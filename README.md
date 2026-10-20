@@ -87,6 +87,10 @@ favicon・OGP・JSON-LD・サイトマップ・404ページを同梱していま
 
 ゲーム向けの構造・崩壊の近似です。実際の建物の安全性を判定するものではありません。
 
+## 紹介ページ
+
+- [制作物ページ（Mori Lab）](https://morilab-garage.com/projects/structure-jenga/)
+
 ## ライセンス
 
 自作コードは[MIT](LICENSE)。同梱の[Three.js](dist/vendor/THREE-LICENSE.txt)はMIT、[Rapier](dist/vendor/RAPIER-LICENSE.txt)はApache-2.0です。
